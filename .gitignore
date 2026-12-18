@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.local
+
+# Data artifacts (raw exports & processed parquet)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Jupyter / Streamlit / IDE
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+*.log
